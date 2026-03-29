@@ -1,0 +1,20 @@
+{
+  "name": "@levee/ink",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./reconciler": "./src/reconciler.ts",
+    "./quote": "./src/quote.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@levee/shared": "workspace:*",
+    "@use-gpu/live": "https://gitlab.com/arsdragonfly/use.gpu.git#workspace=@use-gpu/live&head=html-refactor",
+    "@use-gpu/react": "https://gitlab.com/arsdragonfly/use.gpu.git#workspace=@use-gpu/react&head=html-refactor",
+    "ink": "^5.1.0",
+    "react": "^18.0.0"
+  },
+  "type": "module"
+}

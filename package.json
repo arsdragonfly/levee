@@ -1,0 +1,21 @@
+{
+  "name": "levee",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "packageManager": "yarn@4.13.0",
+  "scripts": {
+    "dev:web": "yarn workspace @levee/app-web dev",
+    "dev:tui": "yarn workspace @levee/app-tui dev",
+    "dev": "concurrently -n web,tui -c blue,green \"yarn dev:web\" \"yarn dev:tui\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "typescript": "^5.7.0"
+  },
+  "resolutions": {
+    "@use-gpu/live": "https://gitlab.com/arsdragonfly/use.gpu.git#workspace=@use-gpu/live&head=html-refactor",
+    "@use-gpu/react": "https://gitlab.com/arsdragonfly/use.gpu.git#workspace=@use-gpu/react&head=html-refactor"
+  }
+}
